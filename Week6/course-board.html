@@ -1,0 +1,51 @@
+<!--
+Course Board Demo
+Professor Lewis
+December 1, 2026
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Resource Board</title>
+    <script src="resource-board-app.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- <style>
+        .focus{
+            background-color: #fff3b0;
+            font-weight: bold;
+            padding: 4px;
+        }
+    </style> -->
+
+</head>
+<body>
+    <h1 id="page-title">SE300 Resource Board</h1>
+    <p id="status">Resources are ready to review.</p>
+
+    <button id="status-btn">Update Status</button>
+    <button id="focus-btn">Highlight JavaScript</button>
+
+    <h2>Weekly Resources</h2>
+    <ul id="resource-list">
+        <li class="resource">HTML Review</li>
+        <li class="resource js-resource">JavaScript Functions</li>
+        <li class="resource">API Notes</li>
+    </ul>
+   <p>Modified Data Output</p>
+   <p id="output">output</p>
+
+   <input id="new-resource" type="text" placeholder="Enter resource name">
+   <button id="add-resource-btn">Add Resource</button>
+
+   <!--Internal or Embeded JavaScript code-->
+   <!-- <script>
+        function announcePage(){
+            console.log("Course Resource Board loaded.");
+            alert("Course Resource Board has loaded.");
+        }
+     announcePage();
+
+   </script> -->
+</body>
+</html>
